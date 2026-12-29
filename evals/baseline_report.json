@@ -1,0 +1,965 @@
+[
+  {
+    "run_id": "ev_5c459f22f8",
+    "name": "ci-bm25",
+    "mode": "bm25",
+    "top_k": 4,
+    "enable_rerank": false,
+    "enable_self_correction": true,
+    "dataset_size": 12,
+    "metrics": {
+      "context_recall": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "relevance": 0.7659,
+      "citation_accuracy": 1.0,
+      "refusal_accuracy": 1.0,
+      "pass_rate": 1.0,
+      "latency_p50_ms": 2.05,
+      "latency_p95_ms": 5.42,
+      "overall_score": 0.9625
+    },
+    "diff": null,
+    "cases": [
+      {
+        "case_id": "k8s-01",
+        "category": "exact-recall",
+        "question": "What is the default HPA scaleDown stabilization window and sync period in Kubernetes?",
+        "expected_sources": [
+          "kubernetes-autoscaling"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.65,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.41,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- The default `scaleDown` stabilization window is 300 seconds (5 minutes), meaning the controller chooses the highest recommended replica co",
+        "retrieved_sources": [
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling"
+        ]
+      },
+      {
+        "case_id": "k8s-02",
+        "category": "paraphrase",
+        "question": "How can event-driven consumers shrink all the way to zero pods when there is no work?",
+        "expected_sources": [
+          "kubernetes-autoscaling"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8667,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.05,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- For event-driven workloads such as Kafka consumers or SQS queues, KEDA (Kubernetes Event-driven Autoscaling) extends HPA with external sca",
+        "retrieved_sources": [
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "oauth2-pkce-security",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "rl-01",
+        "category": "comparison",
+        "question": "Compare Token Bucket versus Fixed Window Counter rate limiting algorithms.",
+        "expected_sources": [
+          "distributed-rate-limiting"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.64,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 4.48,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **Fixed Window Counter**: Counts requests per discrete time bucket (e.g., per minute). [S1]\n- **Token Bucket**: Tokens refill at a steady ",
+        "retrieved_sources": [
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "oauth2-pkce-security",
+          "postgresql-indexing-internals"
+        ]
+      },
+      {
+        "case_id": "rl-02",
+        "category": "architecture",
+        "question": "Why do distributed rate limiters execute Redis updates with Lua scripts?",
+        "expected_sources": [
+          "distributed-rate-limiting"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.95,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.0,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Rate limiters execute check-and-increment operations atomically using Redis Lua scripts or Redis pipelined `MULTI/EXEC` blocks. [S1]\n- A L",
+        "retrieved_sources": [
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting"
+        ]
+      },
+      {
+        "case_id": "rag-01",
+        "category": "formula",
+        "question": "How does Reciprocal Rank Fusion combine BM25 and dense retrieval scores?",
+        "expected_sources": [
+          "rag-evaluation-handbook"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.65,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.02,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Reciprocal Rank Fusion (RRF) merges ranked lists from multiple retrievers without requiring score calibration. [S1]\n- Empirically, combini",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "rag-02",
+        "category": "metrics",
+        "question": "What is the difference between Faithfulness and Context Recall in RAG evaluation?",
+        "expected_sources": [
+          "rag-evaluation-handbook"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.7714,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.96,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Run a versioned golden dataset on every pull request and fail CI if faithfulness, context recall, or MRR drops below a configured threshol",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "pg-01",
+        "category": "database",
+        "question": "When should you use a BRIN index versus a GIN index in PostgreSQL?",
+        "expected_sources": [
+          "postgresql-indexing-internals"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 4.26,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **GIN (Generalized Inverted Index)**: Built for composite values such as `JSONB`, arrays, and full-text `tsvector` columns. [S1]\n- **BRIN ",
+        "retrieved_sources": [
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals"
+        ]
+      },
+      {
+        "case_id": "pg-02",
+        "category": "performance",
+        "question": "How do covering indexes with INCLUDE enable index-only scans in PostgreSQL?",
+        "expected_sources": [
+          "postgresql-indexing-internals"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8286,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.87,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- When the visibility map confirms a heap page is all-visible, PostgreSQL satisfies the query through an **index-only scan** without random ",
+        "retrieved_sources": [
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals"
+        ]
+      },
+      {
+        "case_id": "sec-01",
+        "category": "security",
+        "question": "How does PKCE protect OAuth 2.0 authorization codes on public SPA clients?",
+        "expected_sources": [
+          "oauth2-pkce-security"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.6222,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.97,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- OAuth 2.1 standardizes the Authorization Code Flow with **PKCE (Proof Key for Code Exchange, RFC 7636)** for all clients. [S1]\n- Public cl",
+        "retrieved_sources": [
+          "oauth2-pkce-security",
+          "oauth2-pkce-security",
+          "oauth2-pkce-security",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "mcp-01",
+        "category": "protocol",
+        "question": "Why must stdio MCP servers send diagnostic logs to stderr instead of stdout?",
+        "expected_sources": [
+          "mcp-protocol-spec-notes"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.88,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.13,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **stdio**: The host spawns the server as a local subprocess and exchanges newline-delimited JSON-RPC messages over `stdin` and `stdout` (l",
+        "retrieved_sources": [
+          "mcp-protocol-spec-notes",
+          "mcp-protocol-spec-notes",
+          "mcp-protocol-spec-notes",
+          "distributed-rate-limiting"
+        ]
+      },
+      {
+        "case_id": "refusal-01",
+        "category": "unanswerable",
+        "question": "What is the boiling point of titanium in Kelvin on Mars?",
+        "expected_sources": [],
+        "should_abstain": true,
+        "abstained": true,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 3.03,
+        "passed": true,
+        "answer_preview": "Insufficient evidence in the indexed corpus to answer this question reliably. TraceForge abstained to avoid hallucination.",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting"
+        ]
+      },
+      {
+        "case_id": "refusal-02",
+        "category": "unanswerable",
+        "question": "Who won the 1998 FIFA World Cup final and what was the score?",
+        "expected_sources": [],
+        "should_abstain": true,
+        "abstained": true,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 5.42,
+        "passed": true,
+        "answer_preview": "Insufficient evidence in the indexed corpus to answer this question reliably. TraceForge abstained to avoid hallucination.",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting"
+        ]
+      }
+    ],
+    "created_at": "2026-12-29T07:56:07.850931+00:00"
+  },
+  {
+    "run_id": "ev_b9b298c3dc",
+    "name": "ci-dense",
+    "mode": "dense",
+    "top_k": 4,
+    "enable_rerank": false,
+    "enable_self_correction": true,
+    "dataset_size": 12,
+    "metrics": {
+      "context_recall": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "relevance": 0.7609,
+      "citation_accuracy": 1.0,
+      "refusal_accuracy": 1.0,
+      "pass_rate": 1.0,
+      "latency_p50_ms": 2.0,
+      "latency_p95_ms": 5.39,
+      "overall_score": 0.9617
+    },
+    "diff": null,
+    "cases": [
+      {
+        "case_id": "k8s-01",
+        "category": "exact-recall",
+        "question": "What is the default HPA scaleDown stabilization window and sync period in Kubernetes?",
+        "expected_sources": [
+          "kubernetes-autoscaling"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.85,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.94,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- The default `scaleDown` stabilization window is 300 seconds (5 minutes), meaning the controller chooses the highest recommended replica co",
+        "retrieved_sources": [
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling"
+        ]
+      },
+      {
+        "case_id": "k8s-02",
+        "category": "paraphrase",
+        "question": "How can event-driven consumers shrink all the way to zero pods when there is no work?",
+        "expected_sources": [
+          "kubernetes-autoscaling"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8667,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.05,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- For event-driven workloads such as Kafka consumers or SQS queues, KEDA (Kubernetes Event-driven Autoscaling) extends HPA with external sca",
+        "retrieved_sources": [
+          "kubernetes-autoscaling",
+          "oauth2-pkce-security",
+          "kubernetes-autoscaling",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "rl-01",
+        "category": "comparison",
+        "question": "Compare Token Bucket versus Fixed Window Counter rate limiting algorithms.",
+        "expected_sources": [
+          "distributed-rate-limiting"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.64,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 4.43,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **Fixed Window Counter**: Counts requests per discrete time bucket (e.g., per minute). [S1]\n- **Token Bucket**: Tokens refill at a steady ",
+        "retrieved_sources": [
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "oauth2-pkce-security",
+          "oauth2-pkce-security"
+        ]
+      },
+      {
+        "case_id": "rl-02",
+        "category": "architecture",
+        "question": "Why do distributed rate limiters execute Redis updates with Lua scripts?",
+        "expected_sources": [
+          "distributed-rate-limiting"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.7,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.0,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Rate limiters execute check-and-increment operations atomically using Redis Lua scripts or Redis pipelined `MULTI/EXEC` blocks. [S1]\n- A L",
+        "retrieved_sources": [
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting"
+        ]
+      },
+      {
+        "case_id": "rag-01",
+        "category": "formula",
+        "question": "How does Reciprocal Rank Fusion combine BM25 and dense retrieval scores?",
+        "expected_sources": [
+          "rag-evaluation-handbook"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.65,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.91,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Reciprocal Rank Fusion (RRF) merges ranked lists from multiple retrievers without requiring score calibration. [S1]\n- Empirically, combini",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "rag-02",
+        "category": "metrics",
+        "question": "What is the difference between Faithfulness and Context Recall in RAG evaluation?",
+        "expected_sources": [
+          "rag-evaluation-handbook"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.7714,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.94,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Run a versioned golden dataset on every pull request and fail CI if faithfulness, context recall, or MRR drops below a configured threshol",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "pg-01",
+        "category": "database",
+        "question": "When should you use a BRIN index versus a GIN index in PostgreSQL?",
+        "expected_sources": [
+          "postgresql-indexing-internals"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 4.17,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **GIN (Generalized Inverted Index)**: Built for composite values such as `JSONB`, arrays, and full-text `tsvector` columns. [S1]\n- **BRIN ",
+        "retrieved_sources": [
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals"
+        ]
+      },
+      {
+        "case_id": "pg-02",
+        "category": "performance",
+        "question": "How do covering indexes with INCLUDE enable index-only scans in PostgreSQL?",
+        "expected_sources": [
+          "postgresql-indexing-internals"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8286,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.85,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- When the visibility map confirms a heap page is all-visible, PostgreSQL satisfies the query through an **index-only scan** without random ",
+        "retrieved_sources": [
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals"
+        ]
+      },
+      {
+        "case_id": "sec-01",
+        "category": "security",
+        "question": "How does PKCE protect OAuth 2.0 authorization codes on public SPA clients?",
+        "expected_sources": [
+          "oauth2-pkce-security"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.6222,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.94,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- OAuth 2.1 standardizes the Authorization Code Flow with **PKCE (Proof Key for Code Exchange, RFC 7636)** for all clients. [S1]\n- Public cl",
+        "retrieved_sources": [
+          "oauth2-pkce-security",
+          "oauth2-pkce-security",
+          "oauth2-pkce-security",
+          "oauth2-pkce-security"
+        ]
+      },
+      {
+        "case_id": "mcp-01",
+        "category": "protocol",
+        "question": "Why must stdio MCP servers send diagnostic logs to stderr instead of stdout?",
+        "expected_sources": [
+          "mcp-protocol-spec-notes"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.88,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.05,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **stdio**: The host spawns the server as a local subprocess and exchanges newline-delimited JSON-RPC messages over `stdin` and `stdout` (l",
+        "retrieved_sources": [
+          "mcp-protocol-spec-notes",
+          "mcp-protocol-spec-notes",
+          "mcp-protocol-spec-notes",
+          "kubernetes-autoscaling"
+        ]
+      },
+      {
+        "case_id": "refusal-01",
+        "category": "unanswerable",
+        "question": "What is the boiling point of titanium in Kelvin on Mars?",
+        "expected_sources": [],
+        "should_abstain": true,
+        "abstained": true,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 3.0,
+        "passed": true,
+        "answer_preview": "Insufficient evidence in the indexed corpus to answer this question reliably. TraceForge abstained to avoid hallucination.",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "mcp-protocol-spec-notes",
+          "mcp-protocol-spec-notes",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "refusal-02",
+        "category": "unanswerable",
+        "question": "Who won the 1998 FIFA World Cup final and what was the score?",
+        "expected_sources": [],
+        "should_abstain": true,
+        "abstained": true,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 5.39,
+        "passed": true,
+        "answer_preview": "Insufficient evidence in the indexed corpus to answer this question reliably. TraceForge abstained to avoid hallucination.",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "kubernetes-autoscaling",
+          "rag-evaluation-handbook",
+          "kubernetes-autoscaling"
+        ]
+      }
+    ],
+    "created_at": "2026-12-29T07:56:07.884462+00:00"
+  },
+  {
+    "run_id": "ev_2cd1f090f7",
+    "name": "ci-hybrid",
+    "mode": "hybrid",
+    "top_k": 4,
+    "enable_rerank": true,
+    "enable_self_correction": true,
+    "dataset_size": 12,
+    "metrics": {
+      "context_recall": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "relevance": 0.7859,
+      "citation_accuracy": 1.0,
+      "refusal_accuracy": 1.0,
+      "pass_rate": 1.0,
+      "latency_p50_ms": 1.99,
+      "latency_p95_ms": 5.44,
+      "overall_score": 0.9657
+    },
+    "diff": null,
+    "cases": [
+      {
+        "case_id": "k8s-01",
+        "category": "exact-recall",
+        "question": "What is the default HPA scaleDown stabilization window and sync period in Kubernetes?",
+        "expected_sources": [
+          "kubernetes-autoscaling"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.85,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.91,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- The default `scaleDown` stabilization window is 300 seconds (5 minutes), meaning the controller chooses the highest recommended replica co",
+        "retrieved_sources": [
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling"
+        ]
+      },
+      {
+        "case_id": "k8s-02",
+        "category": "paraphrase",
+        "question": "How can event-driven consumers shrink all the way to zero pods when there is no work?",
+        "expected_sources": [
+          "kubernetes-autoscaling"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8667,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.02,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- For event-driven workloads such as Kafka consumers or SQS queues, KEDA (Kubernetes Event-driven Autoscaling) extends HPA with external sca",
+        "retrieved_sources": [
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "oauth2-pkce-security",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "rl-01",
+        "category": "comparison",
+        "question": "Compare Token Bucket versus Fixed Window Counter rate limiting algorithms.",
+        "expected_sources": [
+          "distributed-rate-limiting"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.64,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 4.41,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **Fixed Window Counter**: Counts requests per discrete time bucket (e.g., per minute). [S1]\n- **Token Bucket**: Tokens refill at a steady ",
+        "retrieved_sources": [
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "oauth2-pkce-security",
+          "distributed-rate-limiting"
+        ]
+      },
+      {
+        "case_id": "rl-02",
+        "category": "architecture",
+        "question": "Why do distributed rate limiters execute Redis updates with Lua scripts?",
+        "expected_sources": [
+          "distributed-rate-limiting"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.95,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.99,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Rate limiters execute check-and-increment operations atomically using Redis Lua scripts or Redis pipelined `MULTI/EXEC` blocks. [S1]\n- A L",
+        "retrieved_sources": [
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting",
+          "distributed-rate-limiting"
+        ]
+      },
+      {
+        "case_id": "rag-01",
+        "category": "formula",
+        "question": "How does Reciprocal Rank Fusion combine BM25 and dense retrieval scores?",
+        "expected_sources": [
+          "rag-evaluation-handbook"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.65,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.98,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Reciprocal Rank Fusion (RRF) merges ranked lists from multiple retrievers without requiring score calibration. [S1]\n- Empirically, combini",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "mcp-protocol-spec-notes"
+        ]
+      },
+      {
+        "case_id": "rag-02",
+        "category": "metrics",
+        "question": "What is the difference between Faithfulness and Context Recall in RAG evaluation?",
+        "expected_sources": [
+          "rag-evaluation-handbook"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.7714,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.92,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- Run a versioned golden dataset on every pull request and fail CI if faithfulness, context recall, or MRR drops below a configured threshol",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook",
+          "rag-evaluation-handbook"
+        ]
+      },
+      {
+        "case_id": "pg-01",
+        "category": "database",
+        "question": "When should you use a BRIN index versus a GIN index in PostgreSQL?",
+        "expected_sources": [
+          "postgresql-indexing-internals"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 4.21,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **GIN (Generalized Inverted Index)**: Built for composite values such as `JSONB`, arrays, and full-text `tsvector` columns. [S1]\n- **BRIN ",
+        "retrieved_sources": [
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals"
+        ]
+      },
+      {
+        "case_id": "pg-02",
+        "category": "performance",
+        "question": "How do covering indexes with INCLUDE enable index-only scans in PostgreSQL?",
+        "expected_sources": [
+          "postgresql-indexing-internals"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.8286,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.84,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- When the visibility map confirms a heap page is all-visible, PostgreSQL satisfies the query through an **index-only scan** without random ",
+        "retrieved_sources": [
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals",
+          "postgresql-indexing-internals"
+        ]
+      },
+      {
+        "case_id": "sec-01",
+        "category": "security",
+        "question": "How does PKCE protect OAuth 2.0 authorization codes on public SPA clients?",
+        "expected_sources": [
+          "oauth2-pkce-security"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.6222,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 1.96,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- OAuth 2.1 standardizes the Authorization Code Flow with **PKCE (Proof Key for Code Exchange, RFC 7636)** for all clients. [S1]\n- Public cl",
+        "retrieved_sources": [
+          "oauth2-pkce-security",
+          "oauth2-pkce-security",
+          "oauth2-pkce-security",
+          "oauth2-pkce-security"
+        ]
+      },
+      {
+        "case_id": "mcp-01",
+        "category": "protocol",
+        "question": "Why must stdio MCP servers send diagnostic logs to stderr instead of stdout?",
+        "expected_sources": [
+          "mcp-protocol-spec-notes"
+        ],
+        "should_abstain": false,
+        "abstained": false,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 0.88,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 2.06,
+        "passed": true,
+        "answer_preview": "Based on the indexed documentation (4 retrieved source(s)):\n- **stdio**: The host spawns the server as a local subprocess and exchanges newline-delimited JSON-RPC messages over `stdin` and `stdout` (l",
+        "retrieved_sources": [
+          "mcp-protocol-spec-notes",
+          "mcp-protocol-spec-notes",
+          "mcp-protocol-spec-notes",
+          "kubernetes-autoscaling"
+        ]
+      },
+      {
+        "case_id": "refusal-01",
+        "category": "unanswerable",
+        "question": "What is the boiling point of titanium in Kelvin on Mars?",
+        "expected_sources": [],
+        "should_abstain": true,
+        "abstained": true,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 3.0,
+        "passed": true,
+        "answer_preview": "Insufficient evidence in the indexed corpus to answer this question reliably. TraceForge abstained to avoid hallucination.",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "mcp-protocol-spec-notes",
+          "distributed-rate-limiting",
+          "mcp-protocol-spec-notes"
+        ]
+      },
+      {
+        "case_id": "refusal-02",
+        "category": "unanswerable",
+        "question": "Who won the 1998 FIFA World Cup final and what was the score?",
+        "expected_sources": [],
+        "should_abstain": true,
+        "abstained": true,
+        "context_recall": 1.0,
+        "mrr": 1.0,
+        "faithfulness": 1.0,
+        "relevance": 1.0,
+        "citation_accuracy": 1.0,
+        "refusal_accuracy": 1.0,
+        "latency_ms": 5.44,
+        "passed": true,
+        "answer_preview": "Insufficient evidence in the indexed corpus to answer this question reliably. TraceForge abstained to avoid hallucination.",
+        "retrieved_sources": [
+          "rag-evaluation-handbook",
+          "kubernetes-autoscaling",
+          "kubernetes-autoscaling",
+          "distributed-rate-limiting"
+        ]
+      }
+    ],
+    "created_at": "2026-12-29T07:56:07.918032+00:00"
+  }
+]

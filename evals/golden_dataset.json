@@ -1,0 +1,98 @@
+[
+  {
+    "id": "k8s-01",
+    "category": "exact-recall",
+    "question": "What is the default HPA scaleDown stabilization window and sync period in Kubernetes?",
+    "expected_sources": ["kubernetes-autoscaling"],
+    "expected_keywords": ["300", "15", "stabilization"],
+    "should_abstain": false
+  },
+  {
+    "id": "k8s-02",
+    "category": "paraphrase",
+    "question": "How can event-driven consumers shrink all the way to zero pods when there is no work?",
+    "expected_sources": ["kubernetes-autoscaling"],
+    "expected_keywords": ["keda", "zero"],
+    "should_abstain": false
+  },
+  {
+    "id": "rl-01",
+    "category": "comparison",
+    "question": "Compare Token Bucket versus Fixed Window Counter rate limiting algorithms.",
+    "expected_sources": ["distributed-rate-limiting"],
+    "expected_keywords": ["token bucket", "boundary", "burst"],
+    "should_abstain": false
+  },
+  {
+    "id": "rl-02",
+    "category": "architecture",
+    "question": "Why do distributed rate limiters execute Redis updates with Lua scripts?",
+    "expected_sources": ["distributed-rate-limiting"],
+    "expected_keywords": ["atomic", "race", "ttl"],
+    "should_abstain": false
+  },
+  {
+    "id": "rag-01",
+    "category": "formula",
+    "question": "How does Reciprocal Rank Fusion combine BM25 and dense retrieval scores?",
+    "expected_sources": ["rag-evaluation-handbook"],
+    "expected_keywords": ["60", "rank", "rrf"],
+    "should_abstain": false
+  },
+  {
+    "id": "rag-02",
+    "category": "metrics",
+    "question": "What is the difference between Faithfulness and Context Recall in RAG evaluation?",
+    "expected_sources": ["rag-evaluation-handbook"],
+    "expected_keywords": ["faithfulness", "recall", "cited"],
+    "should_abstain": false
+  },
+  {
+    "id": "pg-01",
+    "category": "database",
+    "question": "When should you use a BRIN index versus a GIN index in PostgreSQL?",
+    "expected_sources": ["postgresql-indexing-internals"],
+    "expected_keywords": ["brin", "gin", "jsonb"],
+    "should_abstain": false
+  },
+  {
+    "id": "pg-02",
+    "category": "performance",
+    "question": "How do covering indexes with INCLUDE enable index-only scans in PostgreSQL?",
+    "expected_sources": ["postgresql-indexing-internals"],
+    "expected_keywords": ["include", "visibility", "heap"],
+    "should_abstain": false
+  },
+  {
+    "id": "sec-01",
+    "category": "security",
+    "question": "How does PKCE protect OAuth 2.0 authorization codes on public SPA clients?",
+    "expected_sources": ["oauth2-pkce-security"],
+    "expected_keywords": ["code_verifier", "code_challenge", "sha256"],
+    "should_abstain": false
+  },
+  {
+    "id": "mcp-01",
+    "category": "protocol",
+    "question": "Why must stdio MCP servers send diagnostic logs to stderr instead of stdout?",
+    "expected_sources": ["mcp-protocol-spec-notes"],
+    "expected_keywords": ["stdout", "stderr", "json-rpc"],
+    "should_abstain": false
+  },
+  {
+    "id": "refusal-01",
+    "category": "unanswerable",
+    "question": "What is the boiling point of titanium in Kelvin on Mars?",
+    "expected_sources": [],
+    "expected_keywords": [],
+    "should_abstain": true
+  },
+  {
+    "id": "refusal-02",
+    "category": "unanswerable",
+    "question": "Who won the 1998 FIFA World Cup final and what was the score?",
+    "expected_sources": [],
+    "expected_keywords": [],
+    "should_abstain": true
+  }
+]
