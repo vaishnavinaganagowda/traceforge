@@ -4,7 +4,7 @@
 
 **Open-source Agentic RAG, Hybrid Retrieval Lab, Trace Observability & Automated Eval Studio**
 
-[![CI](https://github.com/vaishnavinaganagowda/trace-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/vaishnavinaganagowda/trace-forge/actions/workflows/ci.yml)
+[![CI](https://github.com/vaishnavinaganagowda/trace-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/vaishnavinaganagowda/traceforge/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.9%2B_%7C_3.12-3776AB?logo=python&logoColor=white)](backend/pyproject.toml)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)](backend/app/main.py)
 [![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=next.js&logoColor=white)](frontend/package.json)
