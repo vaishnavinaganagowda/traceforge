@@ -35,8 +35,7 @@ class Settings:
     rrf_k: int = int(os.getenv("RRF_K", "60"))
     min_evidence_score: float = float(os.getenv("MIN_EVIDENCE_SCORE", "0.22"))
     cors_origins_raw: str = os.getenv(
-        "CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000"
-    )
+       "CORS_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000,https://frontend-psi-eight-72.vercel.app"
 
     @property
     def cors_origins(self) -> List[str]:
